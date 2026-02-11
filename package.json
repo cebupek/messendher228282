@@ -1,0 +1,26 @@
+{
+  "name": "p2p-messenger-fixed",
+  "version": "2.0.0",
+  "description": "P2P Месенджер з підтримкою кількох пристроїв та акаунтів",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "messenger",
+    "p2p",
+    "webrtc",
+    "websocket",
+    "multi-device"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
